@@ -3,6 +3,7 @@ Lightkeeper: Cube of Light
 
 Пройдите 50 бесплатных уровней-обманок через 5 космических миров и откройте все 201 испытание на пути к Сердцу Вечности! Никакой рекламы и подписок.
 
+<img src="https://github.com/evilgen21/Lightkeeper/blob/main/1b2f3fef-c75d-4199-af60-85b4be8bcf37.png" width="194" height="420">
 <img src="https://github.com/evilgen21/Lightkeeper/blob/main/03_gravity_worlds.png" width="420" height="194">
 <img src="https://github.com/evilgen21/Lightkeeper/blob/main/01_eclipse_hook.png" width="420" height="194">  
 
