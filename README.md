@@ -5,7 +5,7 @@ Lightkeeper: Cube of Light
 
 <img src="https://github.com/evilgen21/Lightkeeper/blob/main/03_gravity_worlds.png" width="420" height="194">  
 <img src="https://github.com/evilgen21/Lightkeeper/blob/main/01_eclipse_hook.png" width="420" height="194">  
-<img src="https://github.com/evilgen21/Lightkeeper/blob/main/05_emerald_finale.png" width="420" height="194">  
+
 
 Вы думаете, дойти до светящейся двери просто? В мире Lightkeeper всё, на что вы наступаете, может оказаться ловушкой.
 
